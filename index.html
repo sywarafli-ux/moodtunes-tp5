@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodTunes 🎵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <h1>🎵 MoodTunes</h1>
+        <p id="subtitle">Dis-moi comment tu vas, je te fais une playlist !</p>
+        <button id="theme-btn">🌙 Mode nuit</button>
+    </header>
+
+    <main id="app">
+
+        <section id="mood-selector">
+            <h2>Comment tu te sens aujourd'hui ?</h2>
+            <div id="mood-buttons"></div>
+        </section>
+
+        <section id="playlist-section" class="hidden">
+            <h2 id="playlist-title"></h2>
+            <input type="text" id="search-input"
+                   placeholder="🔍 Rechercher une chanson...">
+            <p id="no-results" class="hidden">Aucune chanson trouvée 😢</p>
+            <ul id="playlist"></ul>
+        </section>
+
+        <section id="custom-section">
+            <h2>Ajoute ta propre chanson 🎤</h2>
+            <div id="add-song-form">
+                <input type="text" id="song-input"
+                       placeholder="Titre - Artiste">
+                <button id="add-btn">Ajouter</button>
+            </div>
+            <p id="feedback-msg"></p>
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <p>Tu as sélectionné <span id="mood-count">0</span> humeur(s) aujourd'hui.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

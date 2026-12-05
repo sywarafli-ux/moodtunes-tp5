@@ -1,0 +1,191 @@
+
+/* Style général */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F3FF;
+    color: #333;
+    text-align: center;
+    transition: 0.4s;
+}
+
+header {
+    background-color: #7C3AED;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+#subtitle {
+    font-size: 18px;
+}
+
+main {
+    width: 85%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+h2 {
+    color: #7C3AED;
+}
+
+/* Boutons */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#mood-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.mood-btn {
+    color: #333;
+    font-weight: bold;
+}
+
+.selected {
+    border: 3px solid #7C3AED;
+    box-shadow: 0 4px 10px #aaa;
+}
+
+/* Playlist */
+#playlist {
+    list-style: none;
+    padding: 0;
+}
+
+#playlist li {
+    background-color: #F3E8FF;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background-color: #EF4444;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin: 5px;
+    width: 70%;
+    max-width: 350px;
+}
+
+#add-btn {
+    background-color: #7C3AED;
+    color: white;
+}
+
+#theme-btn {
+    background-color: white;
+    color: #7C3AED;
+}
+
+/* Messages */
+#feedback-msg {
+    font-weight: bold;
+}
+
+#no-results {
+    color: red;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    background-color: #7C3AED;
+    color: white;
+}
+
+/* Animation */
+.animated {
+    animation: apparition 1s ease;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mode nuit */
+.dark-mode {
+    background-color: #1E1B2E;
+    color: white;
+}
+
+.dark-mode section {
+    background-color: #302B43;
+    color: white;
+}
+
+.dark-mode h2 {
+    color: #C4B5FD;
+}
+
+.dark-mode #playlist li {
+    background-color: #49415F;
+    color: white;
+}
+
+.dark-mode input {
+    background-color: #49415F;
+    color: white;
+}
+
+/* Transition playlist */
+#playlist-section {
+    animation: apparition 0.5s ease;
+}
+
+/* Focus clavier */
+button:focus,
+input:focus {
+    outline: 3px solid #A78BFA;
+    outline-offset: 3px;
+}
